@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Flavio Francisco
+—————————————-
+
+Question 1: Looks like product reviews from users/customers. Each row is one review, with columns such as rating (float), title and text (strings), images (list), asin/parent_asin and user_id (strings), timestamp (int), helpful_vote (int) and verified_purchase (bool).
+Question 2: Not quite what I expected. I see the columns with some sample texts of their content, but the output is split into blocks and the long texts are truncated, so it is hard to read each review on one line.
+Question 3: We formatted the output for a better visualization: with pd.set_option we showed all columns (display.max_columns), increased the display width (display.width), limited the column width to 50 characters (display.max_colwidth), and printed the first 10 rows with head(10).
+Question 4: This looks more complete than the previous one. The Reviews dataset has one row per customer review (rating, text, user), while the Metadata dataset has one row per product, with details like price, average_rating, rating_number, store, categories and features. They can be linked by parent_asin.
+Question 5: I found .info() the most helpful because it gives a full summary in one call: column names, data types and non-null counts. It shows which columns have missing values (like price) and need cleaning before passing the data to the ML team.
+Question 6: The cheaper the product, the more frequent it is among the highly rated products: most of them are concentrated at low prices, and the frequency drops as the price increases.
+Question 7: Products priced between 0 and 200 concentrate most of the high ratings, so there is no clear relation between higher price and higher rating. One outlier is a product priced above 800 with a high rating.
